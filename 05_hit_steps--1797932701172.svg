@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="389" viewBox="0 0 720 389">
+<title>Mean search steps</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Times New Roman, Times, serif">
+<text x="22" y="188.0" font-size="19" text-anchor="middle" transform="rotate(-90 22 188.0)">Mean search steps</text>
+<g stroke="#888" stroke-width="1.25" fill="white"><polyline points="190.0,23.0 224.0,23.0" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/></g>
+<text x="233.0" y="29" font-size="17" text-anchor="start">2 log₂ N</text>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="326.0,23.0 360.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(343.0 23.0)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<text x="369.0" y="29" font-size="17" text-anchor="start">Fixed</text>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="438.0,23.0 472.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(455.0 23.0)"><circle r="3.2" fill="#111"/></g></g>
+<text x="481.0" y="29" font-size="17" text-anchor="start">Random</text>
+<rect x="78.0" y="49" width="626.0" height="278" stroke="black" fill="none"/>
+<path d="M78.0 327.0h5" stroke="black"/>
+<text x="69.0" y="332.0" font-size="16" text-anchor="end">0</text>
+<path d="M78.0 296.1h5" stroke="black"/>
+<text x="69.0" y="301.1111111111111" font-size="16" text-anchor="end">5</text>
+<path d="M78.0 265.2h5" stroke="black"/>
+<text x="69.0" y="270.22222222222223" font-size="16" text-anchor="end">10</text>
+<path d="M78.0 234.3h5" stroke="black"/>
+<text x="69.0" y="239.33333333333331" font-size="16" text-anchor="end">15</text>
+<path d="M78.0 203.4h5" stroke="black"/>
+<text x="69.0" y="208.44444444444446" font-size="16" text-anchor="end">20</text>
+<path d="M78.0 172.6h5" stroke="black"/>
+<text x="69.0" y="177.55555555555554" font-size="16" text-anchor="end">25</text>
+<path d="M78.0 141.7h5" stroke="black"/>
+<text x="69.0" y="146.66666666666666" font-size="16" text-anchor="end">30</text>
+<path d="M78.0 110.8h5" stroke="black"/>
+<text x="69.0" y="115.77777777777777" font-size="16" text-anchor="end">35</text>
+<path d="M78.0 79.9h5" stroke="black"/>
+<text x="69.0" y="84.88888888888889" font-size="16" text-anchor="end">40</text>
+<path d="M78.0 49.0h5" stroke="black"/>
+<text x="69.0" y="54.0" font-size="16" text-anchor="end">45</text>
+<path d="M94.0 327v-5" stroke="black"/>
+<text x="94.0" y="348" font-size="16" text-anchor="middle">2⁸</text>
+<path d="M143.5 327v-5" stroke="black"/>
+<path d="M193.0 327v-5" stroke="black"/>
+<text x="193.0" y="348" font-size="16" text-anchor="middle">2¹⁰</text>
+<path d="M242.5 327v-5" stroke="black"/>
+<path d="M292.0 327v-5" stroke="black"/>
+<text x="292.0" y="348" font-size="16" text-anchor="middle">2¹²</text>
+<path d="M341.5 327v-5" stroke="black"/>
+<path d="M391.0 327v-5" stroke="black"/>
+<text x="391.0" y="348" font-size="16" text-anchor="middle">2¹⁴</text>
+<path d="M440.5 327v-5" stroke="black"/>
+<path d="M490.0 327v-5" stroke="black"/>
+<text x="490.0" y="348" font-size="16" text-anchor="middle">2¹⁶</text>
+<path d="M539.5 327v-5" stroke="black"/>
+<path d="M589.0 327v-5" stroke="black"/>
+<text x="589.0" y="348" font-size="16" text-anchor="middle">2¹⁸</text>
+<path d="M638.5 327v-5" stroke="black"/>
+<path d="M688.0 327v-5" stroke="black"/>
+<text x="688.0" y="348" font-size="16" text-anchor="middle">2²⁰</text>
+<text x="391.0" y="375" font-size="19" text-anchor="middle">N (uniform)</text>
+<g stroke="#888" stroke-width="1.25" fill="white"><polyline points="94.0,228.2 143.5,215.8 193.0,203.4 242.5,191.1 292.0,178.7 341.5,166.4 391.0,154.0 440.5,141.7 490.0,129.3 539.5,117.0 589.0,104.6 638.5,92.2 688.0,79.9" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/></g>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="94.0,238.5 143.5,224.3 193.0,214.0 242.5,206.6 292.0,192.9 341.5,181.3 391.0,171.3 440.5,161.2 490.0,151.4 539.5,138.6 589.0,126.0 638.5,118.6 688.0,108.0" stroke-width="1.6" fill="none"/><g transform="translate(94.0 238.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(143.5 224.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(193.0 214.0)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(242.5 206.6)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(292.0 192.9)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(341.5 181.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(391.0 171.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(440.5 161.2)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(490.0 151.4)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(539.5 138.6)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(589.0 126.0)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(638.5 118.6)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(688.0 108.0)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="94.0,232.4 143.5,213.5 193.0,207.1 242.5,195.2 292.0,177.2 341.5,164.1 391.0,153.8 440.5,139.7 490.0,126.7 539.5,117.4 589.0,102.2 638.5,85.5 688.0,78.1" stroke-width="1.6" fill="none"/><g transform="translate(94.0 232.4)"><circle r="3.2" fill="#111"/></g><g transform="translate(143.5 213.5)"><circle r="3.2" fill="#111"/></g><g transform="translate(193.0 207.1)"><circle r="3.2" fill="#111"/></g><g transform="translate(242.5 195.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(292.0 177.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(341.5 164.1)"><circle r="3.2" fill="#111"/></g><g transform="translate(391.0 153.8)"><circle r="3.2" fill="#111"/></g><g transform="translate(440.5 139.7)"><circle r="3.2" fill="#111"/></g><g transform="translate(490.0 126.7)"><circle r="3.2" fill="#111"/></g><g transform="translate(539.5 117.4)"><circle r="3.2" fill="#111"/></g><g transform="translate(589.0 102.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(638.5 85.5)"><circle r="3.2" fill="#111"/></g><g transform="translate(688.0 78.1)"><circle r="3.2" fill="#111"/></g></g>
+</g></svg>
