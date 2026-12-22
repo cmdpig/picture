@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="389" viewBox="0 0 1000 389">
+<title>Mean miss time (ns)</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Times New Roman, Times, serif">
+<text x="22" y="188.0" font-size="19" text-anchor="middle" transform="rotate(-90 22 188.0)">Mean miss time (ns)</text>
+<g stroke="#555" stroke-width="1.25" fill="white"><polyline points="294.0,23.0 328.0,23.0" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/><g transform="translate(311.0 23.0)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g></g>
+<text x="337.0" y="29" font-size="17" text-anchor="start">List</text>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="398.0,23.0 432.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(415.0 23.0)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<text x="441.0" y="29" font-size="17" text-anchor="start">Fixed</text>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="510.0,23.0 544.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(527.0 23.0)"><circle r="3.2" fill="#111"/></g></g>
+<text x="553.0" y="29" font-size="17" text-anchor="start">Random</text>
+<g stroke="#222" stroke-width="1.25" fill="white"><polyline points="630.0,23.0 664.0,23.0" stroke-width="1.6" fill="none" stroke-dasharray="2 3"/><g transform="translate(647.0 23.0)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g></g>
+<text x="673.0" y="29" font-size="17" text-anchor="start">Tree</text>
+<rect x="78.0" y="49" width="441.0" height="278" stroke="black" fill="none"/>
+<path d="M78.0 297.3h5" stroke="black"/>
+<text x="69.0" y="302.2862554928216" font-size="16" text-anchor="end">10²</text>
+<path d="M78.0 223.2h5" stroke="black"/>
+<text x="69.0" y="228.22731248230144" font-size="16" text-anchor="end">10³</text>
+<path d="M78.0 149.2h5" stroke="black"/>
+<text x="69.0" y="154.1683694717813" font-size="16" text-anchor="end">10⁴</text>
+<path d="M78.0 75.1h5" stroke="black"/>
+<text x="69.0" y="80.10942646126114" font-size="16" text-anchor="end">10⁵</text>
+<path d="M94.0 327v-5" stroke="black"/>
+<text x="94.0" y="348" font-size="16" text-anchor="middle">2⁸</text>
+<path d="M128.1 327v-5" stroke="black"/>
+<path d="M162.2 327v-5" stroke="black"/>
+<text x="162.16666666666669" y="348" font-size="16" text-anchor="middle">2¹⁰</text>
+<path d="M196.2 327v-5" stroke="black"/>
+<path d="M230.3 327v-5" stroke="black"/>
+<text x="230.33333333333334" y="348" font-size="16" text-anchor="middle">2¹²</text>
+<path d="M264.4 327v-5" stroke="black"/>
+<path d="M298.5 327v-5" stroke="black"/>
+<text x="298.5" y="348" font-size="16" text-anchor="middle">2¹⁴</text>
+<path d="M332.6 327v-5" stroke="black"/>
+<path d="M366.7 327v-5" stroke="black"/>
+<text x="366.6666666666667" y="348" font-size="16" text-anchor="middle">2¹⁶</text>
+<path d="M400.8 327v-5" stroke="black"/>
+<path d="M434.8 327v-5" stroke="black"/>
+<text x="434.8333333333333" y="348" font-size="16" text-anchor="middle">2¹⁸</text>
+<path d="M468.9 327v-5" stroke="black"/>
+<path d="M503.0 327v-5" stroke="black"/>
+<text x="503.0" y="348" font-size="16" text-anchor="middle">2²⁰</text>
+<text x="298.5" y="375" font-size="19" text-anchor="middle">N (uniform)</text>
+<g stroke="#555" stroke-width="1.25" fill="white"><polyline points="94.0,265.0 128.1,248.5 162.2,221.2 196.2,185.3 230.3,150.6 264.4,123.4 298.5,89.2" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/><g transform="translate(94.0 265.0)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(128.1 248.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(162.2 221.2)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(196.2 185.3)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(230.3 150.6)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(264.4 123.4)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(298.5 89.2)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g></g>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="94.0,300.5 128.1,298.5 162.2,290.9 196.2,285.6 230.3,283.3 264.4,268.8 298.5,263.3 332.6,264.4 366.7,249.8 400.8,248.7 434.8,226.5 468.9,216.1 503.0,203.3" stroke-width="1.6" fill="none"/><g transform="translate(94.0 300.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(128.1 298.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(162.2 290.9)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(196.2 285.6)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(230.3 283.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(264.4 268.8)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(298.5 263.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(332.6 264.4)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(366.7 249.8)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(400.8 248.7)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(434.8 226.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(468.9 216.1)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(503.0 203.3)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="94.0,296.8 128.1,290.9 162.2,290.2 196.2,283.7 230.3,277.1 264.4,261.0 298.5,261.9 332.6,252.8 366.7,245.4 400.8,238.4 434.8,216.9 468.9,204.2 503.0,197.8" stroke-width="1.6" fill="none"/><g transform="translate(94.0 296.8)"><circle r="3.2" fill="#111"/></g><g transform="translate(128.1 290.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(162.2 290.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(196.2 283.7)"><circle r="3.2" fill="#111"/></g><g transform="translate(230.3 277.1)"><circle r="3.2" fill="#111"/></g><g transform="translate(264.4 261.0)"><circle r="3.2" fill="#111"/></g><g transform="translate(298.5 261.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(332.6 252.8)"><circle r="3.2" fill="#111"/></g><g transform="translate(366.7 245.4)"><circle r="3.2" fill="#111"/></g><g transform="translate(400.8 238.4)"><circle r="3.2" fill="#111"/></g><g transform="translate(434.8 216.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(468.9 204.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(503.0 197.8)"><circle r="3.2" fill="#111"/></g></g>
+<g stroke="#222" stroke-width="1.25" fill="white"><polyline points="94.0,315.2 128.1,304.8 162.2,306.5 196.2,294.0 230.3,292.1 264.4,287.8 298.5,284.1 332.6,273.9 366.7,275.6 400.8,267.0 434.8,250.6 468.9,231.0 503.0,219.2" stroke-width="1.6" fill="none" stroke-dasharray="2 3"/><g transform="translate(94.0 315.2)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(128.1 304.8)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(162.2 306.5)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(196.2 294.0)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(230.3 292.1)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(264.4 287.8)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(298.5 284.1)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(332.6 273.9)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(366.7 275.6)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(400.8 267.0)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(434.8 250.6)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(468.9 231.0)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(503.0 219.2)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g></g>
+<rect x="543.0" y="49" width="441.0" height="278" stroke="black" fill="none"/>
+<path d="M543.0 297.3h5" stroke="black"/>
+<path d="M543.0 223.2h5" stroke="black"/>
+<path d="M543.0 149.2h5" stroke="black"/>
+<path d="M543.0 75.1h5" stroke="black"/>
+<path d="M559.0 327v-5" stroke="black"/>
+<text x="559.0" y="348" font-size="16" text-anchor="middle">2⁸</text>
+<path d="M627.2 327v-5" stroke="black"/>
+<text x="627.1666666666666" y="348" font-size="16" text-anchor="middle">2⁹</text>
+<path d="M695.3 327v-5" stroke="black"/>
+<text x="695.3333333333334" y="348" font-size="16" text-anchor="middle">2¹⁰</text>
+<path d="M763.5 327v-5" stroke="black"/>
+<text x="763.5" y="348" font-size="16" text-anchor="middle">2¹¹</text>
+<path d="M831.7 327v-5" stroke="black"/>
+<text x="831.6666666666667" y="348" font-size="16" text-anchor="middle">2¹²</text>
+<path d="M899.8 327v-5" stroke="black"/>
+<text x="899.8333333333333" y="348" font-size="16" text-anchor="middle">2¹³</text>
+<path d="M968.0 327v-5" stroke="black"/>
+<text x="968.0" y="348" font-size="16" text-anchor="middle">2¹⁴</text>
+<text x="763.5" y="375" font-size="19" text-anchor="middle">N (odd)</text>
+<g stroke="#555" stroke-width="1.25" fill="white"><polyline points="559.0,271.9 627.2,247.5 695.3,218.5 763.5,179.5 831.7,151.6 899.8,116.6 968.0,89.4" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/><g transform="translate(559.0 271.9)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(627.2 247.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(695.3 218.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(763.5 179.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(831.7 151.6)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(899.8 116.6)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(968.0 89.4)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g></g>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="559.0,245.6 627.2,217.7 695.3,168.9 763.5,159.3 831.7,121.5 899.8,93.2 968.0,60.8" stroke-width="1.6" fill="none"/><g transform="translate(559.0 245.6)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(627.2 217.7)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(695.3 168.9)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(763.5 159.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(831.7 121.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(899.8 93.2)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(968.0 60.8)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="559.0,300.3 627.2,295.2 695.3,294.8 763.5,286.9 831.7,281.2 899.8,261.9 968.0,255.8" stroke-width="1.6" fill="none"/><g transform="translate(559.0 300.3)"><circle r="3.2" fill="#111"/></g><g transform="translate(627.2 295.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(695.3 294.8)"><circle r="3.2" fill="#111"/></g><g transform="translate(763.5 286.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(831.7 281.2)"><circle r="3.2" fill="#111"/></g><g transform="translate(899.8 261.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(968.0 255.8)"><circle r="3.2" fill="#111"/></g></g>
+<g stroke="#222" stroke-width="1.25" fill="white"><polyline points="559.0,310.2 627.2,305.7 695.3,308.9 763.5,268.5 831.7,292.7 899.8,284.2 968.0,277.9" stroke-width="1.6" fill="none" stroke-dasharray="2 3"/><g transform="translate(559.0 310.2)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(627.2 305.7)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(695.3 308.9)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(763.5 268.5)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(831.7 292.7)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(899.8 284.2)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g><g transform="translate(968.0 277.9)"><path d="M0 -4L4 0L0 4L-4 0Z"/></g></g>
+</g></svg>
