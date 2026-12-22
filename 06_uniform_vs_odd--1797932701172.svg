@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="389" viewBox="0 0 720 389">
+<title>Mean search steps</title>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Times New Roman, Times, serif">
+<text x="22" y="188.0" font-size="19" text-anchor="middle" transform="rotate(-90 22 188.0)">Mean search steps</text>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="110.0,23.0 144.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(127.0 23.0)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<text x="153.0" y="29" font-size="17" text-anchor="start">Fixed (uniform)</text>
+<g stroke="#333" stroke-width="1.25" fill="white"><polyline points="302.0,23.0 336.0,23.0" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/><g transform="translate(319.0 23.0)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g></g>
+<text x="345.0" y="29" font-size="17" text-anchor="start">Fixed (odd)</text>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="462.0,23.0 496.0,23.0" stroke-width="1.6" fill="none"/><g transform="translate(479.0 23.0)"><circle r="3.2" fill="#111"/></g></g>
+<text x="505.0" y="29" font-size="17" text-anchor="start">Random (both)</text>
+<rect x="78.0" y="49" width="626.0" height="278" stroke="black" fill="none"/>
+<path d="M78.0 326.6h5" stroke="black"/>
+<text x="69.0" y="331.64801619210743" font-size="16" text-anchor="end">10¹</text>
+<path d="M78.0 236.3h5" stroke="black"/>
+<text x="69.0" y="241.30945625266548" font-size="16" text-anchor="end">10²</text>
+<path d="M78.0 146.0h5" stroke="black"/>
+<text x="69.0" y="150.97089631322356" font-size="16" text-anchor="end">10³</text>
+<path d="M78.0 55.6h5" stroke="black"/>
+<text x="69.0" y="60.63233637378164" font-size="16" text-anchor="end">10⁴</text>
+<path d="M94.0 327v-5" stroke="black"/>
+<text x="94.0" y="348" font-size="16" text-anchor="middle">2⁸</text>
+<path d="M193.0 327v-5" stroke="black"/>
+<text x="193.0" y="348" font-size="16" text-anchor="middle">2⁹</text>
+<path d="M292.0 327v-5" stroke="black"/>
+<text x="292.0" y="348" font-size="16" text-anchor="middle">2¹⁰</text>
+<path d="M391.0 327v-5" stroke="black"/>
+<text x="391.0" y="348" font-size="16" text-anchor="middle">2¹¹</text>
+<path d="M490.0 327v-5" stroke="black"/>
+<text x="490.0" y="348" font-size="16" text-anchor="middle">2¹²</text>
+<path d="M589.0 327v-5" stroke="black"/>
+<text x="589.0" y="348" font-size="16" text-anchor="middle">2¹³</text>
+<path d="M688.0 327v-5" stroke="black"/>
+<text x="688.0" y="348" font-size="16" text-anchor="middle">2¹⁴</text>
+<text x="391.0" y="375" font-size="19" text-anchor="middle">N</text>
+<g stroke="#444" stroke-width="1.25" fill="white"><polyline points="94.0,312.5 193.0,306.7 292.0,303.0 391.0,300.5 490.0,296.3 589.0,293.0 688.0,290.4" stroke-width="1.6" fill="none"/><g transform="translate(94.0 312.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(193.0 306.7)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(292.0 303.0)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(391.0 300.5)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(490.0 296.3)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(589.0 293.0)"><path d="M0 -4.5L4 3H-4Z"/></g><g transform="translate(688.0 290.4)"><path d="M0 -4.5L4 3H-4Z"/></g></g>
+<g stroke="#333" stroke-width="1.25" fill="white"><polyline points="94.0,226.5 193.0,199.4 292.0,172.2 391.0,145.0 490.0,117.8 589.0,90.6 688.0,63.5" stroke-width="1.6" fill="none" stroke-dasharray="7 4"/><g transform="translate(94.0 226.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(193.0 199.4)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(292.0 172.2)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(391.0 145.0)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(490.0 117.8)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(589.0 90.6)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g><g transform="translate(688.0 63.5)"><rect x="-3.1" y="-3.1" width="6.2" height="6.2"/></g></g>
+<g stroke="#111" stroke-width="1.25" fill="white"><polyline points="94.0,309.9 193.0,302.8 292.0,300.6 391.0,296.9 490.0,291.9 589.0,288.6 688.0,286.2" stroke-width="1.6" fill="none"/><g transform="translate(94.0 309.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(193.0 302.8)"><circle r="3.2" fill="#111"/></g><g transform="translate(292.0 300.6)"><circle r="3.2" fill="#111"/></g><g transform="translate(391.0 296.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(490.0 291.9)"><circle r="3.2" fill="#111"/></g><g transform="translate(589.0 288.6)"><circle r="3.2" fill="#111"/></g><g transform="translate(688.0 286.2)"><circle r="3.2" fill="#111"/></g></g>
+</g></svg>
